@@ -1,5 +1,5 @@
 %{
-  "build_dot_zig": {:hex, :build_dot_zig, "0.8.0", "20c717cf8bdf3dc115864b9ca535e54cc7f2e0c7a54f3abebb1f1c25b8a83c9a", [:mix], [{:castore, "~> 1.0", [hex: :castore, repo: "hexpm", optional: false]}, {:jason, "~> 1.4", [hex: :jason, repo: "hexpm", optional: false]}], "hexpm", "aef17a58f58d0c72e85d6b262ae95943496f828a76081cf861db0bc2f7a4684a"},
+  "build_dot_zig": {:hex, :build_dot_zig, "0.9.1", "74d392f285ec499a761a98cd08bf2a7396212c4359defbf224b9116838903c81", [:mix], [{:castore, "~> 1.0", [hex: :castore, repo: "hexpm", optional: false]}, {:jason, "~> 1.4", [hex: :jason, repo: "hexpm", optional: false]}], "hexpm", "7e9f7b329be5fd34ad0d45d297dd2e236933673bca15c96cd5ebce6fad6a8a46"},
   "castore": {:hex, :castore, "1.0.22", "a01978e6a5d42fa3a34143630588f92036e7d90e2309ecdd466722d1279a2213", [:mix], [], "hexpm", "c2a4d42723b4affbc1c3e15d8f6df3f7d8f1f627c84de643383634cce58493d5"},
   "jason": {:hex, :jason, "1.4.5", "2e3a008590b0b8d7388c20293e9dcc9cf3e5d642fd2a114e4cbbb52e595d940a", [:mix], [{:decimal, "~> 1.0 or ~> 2.0 or ~> 3.0", [hex: :decimal, repo: "hexpm", optional: true]}], "hexpm", "b0c823996102bcd0239b3c2444eb00409b72f6a140c1950bc8b457d836b30684"},
 }
