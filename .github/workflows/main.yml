@@ -87,3 +87,13 @@ jobs:
 
       - name: Run tests
         run: mix test
+
+  ci:
+    name: CI
+    runs-on: ubuntu-24.04
+    needs: [test]
+    if: always()
+    steps:
+      - name: Check test matrix result
+        if: needs.test.result != 'success'
+        run: exit 1
